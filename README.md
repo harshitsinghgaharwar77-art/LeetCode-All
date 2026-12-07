@@ -181,6 +181,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3524-find-x-value-of-array-i) |
@@ -247,6 +248,7 @@
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3360-stone-removal-game](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3525-find-x-value-of-array-ii) |
@@ -1116,6 +1118,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 ## Iterator
 |  |
 | ------- |
@@ -1360,6 +1363,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1019-next-greater-node-in-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1019-next-greater-node-in-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
 ## Data Stream
 |  |
 | ------- |
