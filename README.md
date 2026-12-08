@@ -311,6 +311,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0451-sort-characters-by-frequency) |
+| [0460-lfu-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0460-lfu-cache) |
 | [0480-sliding-window-median](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0480-sliding-window-median) |
 | [0491-non-decreasing-subsequences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0496-next-greater-element-i) |
@@ -1017,6 +1018,7 @@
 | [0295-find-median-from-data-stream](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0304-range-sum-query-2d-immutable](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0304-range-sum-query-2d-immutable) |
+| [0460-lfu-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0460-lfu-cache) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0729-my-calendar-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0731-my-calendar-ii) |
@@ -1036,6 +1038,7 @@
 | [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0206-reverse-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0460-lfu-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0460-lfu-cache) |
 | [1019-next-greater-node-in-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1019-next-greater-node-in-linked-list) |
 | [1472-design-browser-history](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1472-design-browser-history) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -1044,6 +1047,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0460-lfu-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0460-lfu-cache) |
 | [1472-design-browser-history](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1472-design-browser-history) |
 ## Greedy
 |  |
