@@ -303,6 +303,7 @@
 | [0127-word-ladder](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0127-word-ladder) |
 | [0138-copy-list-with-random-pointer](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0139-word-break) |
+| [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0187-repeated-dna-sequences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0187-repeated-dna-sequences) |
 | [0264-ugly-number-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0268-missing-number) |
@@ -1008,6 +1009,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0225-implement-stack-using-queues) |
@@ -1031,6 +1033,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0024-swap-nodes-in-pairs) |
 | [0138-copy-list-with-random-pointer](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0138-copy-list-with-random-pointer) |
+| [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0206-reverse-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1019-next-greater-node-in-linked-list) |
@@ -1039,6 +1042,7 @@
 ## Doubly-Linked List
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1472-design-browser-history](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1472-design-browser-history) |
 ## Greedy
