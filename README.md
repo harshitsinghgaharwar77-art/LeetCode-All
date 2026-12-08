@@ -1005,6 +1005,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0232-implement-queue-using-stacks) |
@@ -1095,6 +1096,7 @@
 | [0032-longest-valid-parentheses](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0071-simplify-path) |
+| [0155-min-stack](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0232-implement-queue-using-stacks) |
