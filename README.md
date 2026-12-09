@@ -160,6 +160,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2270-number-of-ways-to-split-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2270-number-of-ways-to-split-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -348,6 +349,7 @@
 | [1932-merge-bsts-to-create-single-bst](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2032-two-out-of-three](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2032-two-out-of-three) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2653-sliding-subarray-beauty](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2653-sliding-subarray-beauty) |
 | [2747-count-zero-request-servers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2747-count-zero-request-servers) |
@@ -434,6 +436,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2864-maximum-odd-binary-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2864-maximum-odd-binary-number) |
@@ -1524,6 +1527,7 @@
 | [0214-shortest-palindrome](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1392-longest-happy-prefix) |
+| [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
