@@ -62,6 +62,7 @@
 | [0518-coin-change-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0542-01-matrix) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0621-task-scheduler](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0645-set-mismatch) |
@@ -319,6 +320,7 @@
 | [0496-next-greater-element-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0621-task-scheduler](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0645-set-mismatch) |
@@ -399,6 +401,7 @@
 | [0520-detect-capital](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0567-permutation-in-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0647-palindromic-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0678-valid-parenthesis-string) |
 | [0686-repeated-string-match](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0686-repeated-string-match) |
