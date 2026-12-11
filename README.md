@@ -186,6 +186,7 @@
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
 | [3033-modify-the-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3033-modify-the-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3364-minimum-positive-sum-subarray) |
