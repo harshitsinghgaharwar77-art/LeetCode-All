@@ -187,6 +187,7 @@
 | [3033-modify-the-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3033-modify-the-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3074-apple-redistribution-into-boxes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3074-apple-redistribution-into-boxes) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3364-minimum-positive-sum-subarray) |
@@ -987,6 +988,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3074-apple-redistribution-into-boxes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3074-apple-redistribution-into-boxes) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -1119,6 +1121,7 @@
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2864-maximum-odd-binary-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2864-maximum-odd-binary-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3074-apple-redistribution-into-boxes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3074-apple-redistribution-into-boxes) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3789-minimum-cost-to-acquire-required-items) |
