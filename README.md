@@ -189,6 +189,7 @@
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3074-apple-redistribution-into-boxes) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3411-maximum-subarray-with-equal-products) |
