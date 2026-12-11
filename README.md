@@ -184,6 +184,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [2942-find-words-containing-character](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2942-find-words-containing-character) |
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
+| [3033-modify-the-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3033-modify-the-matrix) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -752,6 +753,7 @@
 | [1672-richest-customer-wealth](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3033-modify-the-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3033-modify-the-matrix) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3882-minimum-xor-path-in-a-grid) |
