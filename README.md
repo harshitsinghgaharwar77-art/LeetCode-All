@@ -373,6 +373,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -472,6 +473,7 @@
 | [2942-find-words-containing-character](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2942-find-words-containing-character) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3110-score-of-a-string) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3863-minimum-operations-to-sort-a-string) |
