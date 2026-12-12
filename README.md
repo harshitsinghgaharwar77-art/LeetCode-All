@@ -98,6 +98,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0976-largest-perimeter-triangle) |
 | [0980-unique-paths-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0980-unique-paths-iii) |
 | [0983-minimum-cost-for-tickets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0983-minimum-cost-for-tickets) |
+| [0989-add-to-array-form-of-integer](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0989-add-to-array-form-of-integer) |
 | [0992-subarrays-with-k-different-integers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1004-max-consecutive-ones-iii) |
@@ -242,6 +243,7 @@
 | [0836-rectangle-overlap](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0973-k-closest-points-to-origin) |
 | [0976-largest-perimeter-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0976-largest-perimeter-triangle) |
+| [0989-add-to-array-form-of-integer](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0989-add-to-array-form-of-integer) |
 | [1030-matrix-cells-in-distance-order](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1030-matrix-cells-in-distance-order) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1137-n-th-tribonacci-number) |
