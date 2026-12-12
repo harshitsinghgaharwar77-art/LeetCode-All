@@ -110,6 +110,7 @@
 | [1046-last-stone-weight](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1049-last-stone-weight-ii) |
+| [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
 | [1095-find-in-mountain-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1095-find-in-mountain-array) |
@@ -1006,6 +1007,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0976-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1030-matrix-cells-in-distance-order) |
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
+| [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
 | [1096-brace-expansion-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1331-rank-transform-of-an-array) |
@@ -1617,6 +1619,7 @@
 ## Bubble Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
 | [1859-sorting-the-sentence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1859-sorting-the-sentence) |
 ## Hamiltonian Path
 |  |
@@ -1649,4 +1652,8 @@
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
