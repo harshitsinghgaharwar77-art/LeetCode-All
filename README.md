@@ -115,6 +115,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
 | [1095-find-in-mountain-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1095-find-in-mountain-array) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 | [1162-as-far-from-land-as-possible](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1162-as-far-from-land-as-possible) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1248-count-number-of-nice-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1248-count-number-of-nice-subarrays) |
@@ -367,6 +368,7 @@
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
 | [1079-letter-tile-possibilities](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1079-letter-tile-possibilities) |
 | [1096-brace-expansion-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1096-brace-expansion-ii) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1331-rank-transform-of-an-array) |
@@ -1012,6 +1014,7 @@
 | [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
 | [1096-brace-expansion-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1096-brace-expansion-ii) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -1418,6 +1421,7 @@
 | ------- |
 | [0455-assign-cookies](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0976-largest-perimeter-triangle) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 ## Meet in the Middle
 |  |
 | ------- |
@@ -1622,6 +1626,7 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 | [1859-sorting-the-sentence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1859-sorting-the-sentence) |
 ## Hamiltonian Path
 |  |
@@ -1658,4 +1663,5 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
