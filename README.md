@@ -111,6 +111,7 @@
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1049-last-stone-weight-ii) |
 | [1051-height-checker](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1051-height-checker) |
+| [1089-duplicate-zeros](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1089-duplicate-zeros) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
 | [1095-find-in-mountain-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1095-find-in-mountain-array) |
@@ -828,6 +829,7 @@
 | [0881-boats-to-save-people](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0948-bag-of-tokens) |
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
+| [1089-duplicate-zeros](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1768-merge-strings-alternately) |
 | [1898-maximum-number-of-removable-characters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1898-maximum-number-of-removable-characters) |
