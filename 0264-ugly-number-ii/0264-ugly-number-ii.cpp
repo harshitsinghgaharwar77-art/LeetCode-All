@@ -1,23 +1,20 @@
 class Solution {
 public:
     int nthUglyNumber(int n) {
-        vector<int> arr(n+1);
-        // arr[i] -> ith ugly num
-        // arr[n] -> nth ugly num
-        int i5, i2, i3;
-        // 1st ugly num
-        i5 = i2 = i3 = 1;
-        arr[1] = 1;
-        for(int i = 2; i <= n; i++){
-            int i2uglyNum = arr[i2]*2;
-            int i3uglyNum = arr[i3]*3;
-            int i5uglyNum = arr[i5]*5;
-            int minUglyNum = min(i2uglyNum, min(i3uglyNum,i5uglyNum));
-            arr[i] = minUglyNum;
-            if(minUglyNum == i2uglyNum) i2++;
-            if(minUglyNum == i3uglyNum) i3++;
-            if(minUglyNum == i5uglyNum) i5++;
+        vector<int> un(n+1);
+        un[1] = 1;
+        int i2, i3, i5;
+        i2 = i3 = i5 = 1;
+        for (int i = 2; i <= n; i++) {
+            int i2uglynum = un[i2]*2;
+            int i3uglynum = un[i3]*3;
+            int i5uglynum = un[i5]*5;
+            int minuglynum = min(i2uglynum, min(i3uglynum, i5uglynum));
+            un[i] = minuglynum;
+            if(minuglynum == i2uglynum) i2++;
+            if(minuglynum == i3uglynum) i3++;
+            if(minuglynum == i5uglynum) i5++;
         }
-        return arr[n];
+        return un[n];
     }
 };
