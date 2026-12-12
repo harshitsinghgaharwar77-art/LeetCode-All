@@ -250,6 +250,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0989-add-to-array-form-of-integer) |
 | [1030-matrix-cells-in-distance-order](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1030-matrix-cells-in-distance-order) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1103-distribute-candies-to-people](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1103-distribute-candies-to-people) |
 | [1137-n-th-tribonacci-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1137-n-th-tribonacci-number) |
 | [1185-day-of-the-week](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1185-day-of-the-week) |
 | [1201-ugly-number-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1201-ugly-number-iii) |
@@ -974,6 +975,7 @@
 | [0657-robot-return-to-origin](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0735-asteroid-collision) |
 | [1094-car-pooling](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1094-car-pooling) |
+| [1103-distribute-candies-to-people](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1103-distribute-candies-to-people) |
 | [1389-create-target-array-in-the-given-order](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1389-create-target-array-in-the-given-order) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1688-count-of-matches-in-tournament](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1688-count-of-matches-in-tournament) |
