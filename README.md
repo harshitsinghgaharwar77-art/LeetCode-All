@@ -93,6 +93,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0931-minimum-falling-path-sum) |
 | [0948-bag-of-tokens](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0948-bag-of-tokens) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0973-k-closest-points-to-origin) |
 | [0980-unique-paths-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0980-unique-paths-iii) |
 | [0983-minimum-cost-for-tickets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0983-minimum-cost-for-tickets) |
@@ -355,6 +356,7 @@
 | [0904-fruit-into-baskets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0930-binary-subarrays-with-sum) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0992-subarrays-with-k-different-integers) |
 | [1048-longest-string-chain](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1048-longest-string-chain) |
 | [1079-letter-tile-possibilities](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1079-letter-tile-possibilities) |
@@ -1635,4 +1637,8 @@
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0961-n-repeated-element-in-size-2n-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0961-n-repeated-element-in-size-2n-array) |
 <!---LeetCode Topics End-->
