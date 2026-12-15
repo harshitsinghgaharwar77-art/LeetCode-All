@@ -14,8 +14,8 @@ public:
     int maxDepth(TreeNode* root) {
         // base case
         if(root == nullptr) return 0;
-        int left = maxDepth(root -> left);
-        int right = maxDepth(root -> right);
-        return 1 + max(left, right);
+        int leftHeight = maxDepth(root -> left);
+        int rightHeight = maxDepth(root -> right);
+        return 1 + max(leftHeight, rightHeight);
     }
 };
