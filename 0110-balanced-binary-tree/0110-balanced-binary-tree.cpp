@@ -10,20 +10,22 @@
  * };
  */
 class Solution {
-    private:
+private:
     int getHeight(TreeNode* root){
-        if(root == nullptr) return 0;
-        return 1 + max(getHeight(root->left), getHeight(root->right));
+        if (root == nullptr) {
+            return 0;
+        }
+        return 1 + max(getHeight(root -> left), getHeight(root -> right));
     }
 public:
     bool isBalanced(TreeNode* root) {
         // base case
-        if(root == NULL) return true;
+        if(root == nullptr) return true;
         bool leftAns = isBalanced(root -> left);
         bool rightAns = isBalanced(root -> right);
-        int leftheight = getHeight(root -> left);
-        int rightheight = getHeight(root -> right);
-        bool cond = abs(rightheight-leftheight) <= 1;
+        int leftHeight = getHeight(root -> left);
+        int rightHeight = getHeight(root -> right);
+        bool cond = abs(leftHeight - rightHeight) <= 1;
         return (leftAns && rightAns && cond);
     }
 };
