@@ -1,35 +1,27 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     TreeNode *left;
- *     TreeNode *right;
- *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
- *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
- * };
- */
+
 class Solution {
-    TreeNode* solve(vector<int>& nums, int left, int right){
-        // base case
-        if(left > right) return NULL;
-        // find maximum value
-        int maxi = left;
-        for(int i =left; i <= right; i++){
-            if(nums[i] > nums[maxi]){
+public:
+    TreeNode* solve(vector<int>& nums, int start, int end) {
+        if (start > end) return nullptr;
+
+        int maxi = start;
+
+        for (int i = start; i <= end; i++) {
+            if (nums[i] > nums[maxi]) {
                 maxi = i;
             }
         }
-        // build root node
+
         TreeNode* root = new TreeNode(nums[maxi]);
-        // build left and right sub trees
-        root -> left = solve(nums, left, maxi-1);
-        root -> right = solve(nums, maxi+1, right);
+
+        root->left = solve(nums, start, maxi - 1);
+        root->right = solve(nums, maxi + 1, end);
 
         return root;
     }
-public:
+
     TreeNode* constructMaximumBinaryTree(vector<int>& nums) {
-        return solve(nums,0,nums.size()-1);
+        int n = nums.size();
+        return solve(nums, 0, n - 1);
     }
 };
