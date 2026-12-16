@@ -732,6 +732,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0130-surrounded-regions) |
+| [0145-binary-tree-postorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0145-binary-tree-postorder-traversal) |
 | [0207-course-schedule](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0210-course-schedule-ii) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -913,6 +914,7 @@
 | [0113-path-sum-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0145-binary-tree-postorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -956,6 +958,7 @@
 | [0113-path-sum-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0145-binary-tree-postorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -1217,6 +1220,7 @@
 | [0042-trapping-rain-water](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0094-binary-tree-inorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0225-implement-stack-using-queues) |
