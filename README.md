@@ -396,6 +396,7 @@
 | [2032-two-out-of-three](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2032-two-out-of-three) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2295-replace-elements-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -502,6 +503,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -537,6 +539,7 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2287-rearrange-characters-to-make-target-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Prefix Sum
 |  |
