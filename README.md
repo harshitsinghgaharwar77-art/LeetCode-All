@@ -225,6 +225,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3886-sum-of-sortable-integers) |
@@ -309,6 +310,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3886-sum-of-sortable-integers) |
 ## Number Theory
 |  |
