@@ -281,6 +281,7 @@
 | [2413-smallest-even-multiple](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2582-pass-the-pillow](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2582-pass-the-pillow) |
 | [2652-sum-multiples](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2769-find-the-maximum-achievable-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -1023,6 +1024,7 @@
 | [2022-convert-1d-array-into-2d-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2295-replace-elements-in-an-array) |
+| [2582-pass-the-pillow](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2582-pass-the-pillow) |
 | [3360-stone-removal-game](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3498-reverse-degree-of-a-string) |
 ## Sorting
