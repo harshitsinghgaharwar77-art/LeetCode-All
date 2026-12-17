@@ -288,6 +288,7 @@
 | [2864-maximum-odd-binary-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2864-maximum-odd-binary-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays) |
@@ -1025,6 +1026,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2295-replace-elements-in-an-array) |
 | [2582-pass-the-pillow](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2582-pass-the-pillow) |
+| [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3498-reverse-degree-of-a-string) |
 ## Sorting
