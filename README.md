@@ -154,6 +154,7 @@
 | [1732-find-the-highest-altitude](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1748-sum-of-unique-elements) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [1765-map-of-highest-peak](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1765-map-of-highest-peak) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1870-minimum-speed-to-arrive-on-time) |
@@ -822,6 +823,7 @@
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1463-cherry-pickup-ii) |
 | [1672-richest-customer-wealth](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1672-richest-customer-wealth) |
+| [1765-map-of-highest-peak](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1765-map-of-highest-peak) |
 | [1992-find-all-groups-of-farmland](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1992-find-all-groups-of-farmland) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -1135,6 +1137,7 @@
 | [1319-number-of-operations-to-make-network-connected](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1609-even-odd-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1609-even-odd-tree) |
+| [1765-map-of-highest-peak](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1765-map-of-highest-peak) |
 | [1992-find-all-groups-of-farmland](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1992-find-all-groups-of-farmland) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
