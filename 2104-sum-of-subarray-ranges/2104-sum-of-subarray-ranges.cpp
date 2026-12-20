@@ -1,103 +1,100 @@
 
 class Solution {
-    private:
-    vector<int> getNSL(vector<int>& arr, int n){
-        vector<int> ans(n);
+private:
+    long long sumSubarrayMax(vector<int>& nums){
+
+        int n = nums.size();
+
+        vector<int> left(n), right(n);
         stack<int> st;
+
+        // Previous Greater Element (strictly greater)
         for(int i = 0; i < n; i++){
-            if(st.empty()){
-                ans[i] = -1;
-            }else{
-                while(!st.empty() && arr[st.top()] > arr[i]){
-                    st.pop();  
-                }
-                ans[i] = st.empty() ? -1 : st.top();
+
+            while(!st.empty() && nums[st.top()] <= nums[i]){
+                st.pop();
             }
+
+            left[i] = st.empty() ? i + 1 : i - st.top();
+
             st.push(i);
         }
-        return ans;
-    }
 
-    vector<int> getNSR(vector<int>& arr, int n){
-        vector<int> ans(n);
-        stack<int> st;
-        for(int i = n-1; i >= 0; i--){
-            if(st.empty()){
-                ans[i] = n;
-            }else{
-                while(!st.empty() && arr[st.top()] >= arr[i]){
-                    st.pop();  
-                }
-                ans[i] = st.empty() ? n : st.top();
+        while(!st.empty())
+            st.pop();
+
+        // Next Greater Element or Equal
+        for(int i = n - 1; i >= 0; i--){
+
+            while(!st.empty() && nums[st.top()] < nums[i]){
+                st.pop();
             }
+
+            right[i] = st.empty() ? n - i : st.top() - i;
+
             st.push(i);
         }
-        return ans;
-    }
 
-    // Next Greater Left
-    vector<int> getNGL(vector<int>& arr, int n){
-        vector<int> ans(n);
-        stack<int> st;
+        long long sum = 0;
+
         for(int i = 0; i < n; i++){
-            if(st.empty()){
-                ans[i] = -1;
-            }else{
-                while(!st.empty() && arr[st.top()] < arr[i]){
-                    st.pop();  
-                }
-                ans[i] = st.empty() ? -1 : st.top();
-            }
-            st.push(i);
+
+            sum += 1LL * nums[i] * left[i] * right[i];
         }
-        return ans;
+
+        return sum;
     }
 
-    // Next Greater Right
-    vector<int> getNGR(vector<int>& arr, int n){
-        vector<int> ans(n);
+    long long sumSubarrayMin(vector<int>& nums){
+
+        int n = nums.size();
+
+        vector<int> left(n), right(n);
         stack<int> st;
-        for(int i = n-1; i >= 0; i--){
-            if(st.empty()){
-                ans[i] = n;
-            }else{
-                while(!st.empty() && arr[st.top()] <= arr[i]){
-                    st.pop();  
-                }
-                ans[i] = st.empty() ? n : st.top();
+
+        // Previous Smaller Element (strictly smaller)
+        for(int i = 0; i < n; i++){
+
+            while(!st.empty() && nums[st.top()] >= nums[i]){
+                st.pop();
             }
+
+            left[i] = st.empty() ? i + 1 : i - st.top();
+
             st.push(i);
         }
-        return ans;
+
+        while(!st.empty())
+            st.pop();
+
+        // Next Smaller Element or Equal
+        for(int i = n - 1; i >= 0; i--){
+
+            while(!st.empty() && nums[st.top()] > nums[i]){
+                st.pop();
+            }
+
+            right[i] = st.empty() ? n - i : st.top() - i;
+
+            st.push(i);
+        }
+
+        long long sum = 0;
+
+        for(int i = 0; i < n; i++){
+
+            sum += 1LL * nums[i] * left[i] * right[i];
+        }
+
+        return sum;
     }
 
 public:
     long long subArrayRanges(vector<int>& nums) {
-        int n = nums.size();
 
-        vector<int> NSL = getNSL(nums, n);
-        vector<int> NSR = getNSR(nums, n);
+        long long maxi = sumSubarrayMax(nums);
+        long long mini = sumSubarrayMin(nums);
 
-        vector<int> NGL = getNGL(nums, n);
-        vector<int> NGR = getNGR(nums, n);
-
-        long long sumMin = 0;
-        long long sumMax = 0;
-
-        for(int i = 0; i < n; i++){
-            long long ls = i - NSL[i];
-            long long rs = NSR[i] - i;
-
-            long long totalWays = ls * rs;
-            sumMin += (long long)nums[i] * totalWays;
-
-            ls = i - NGL[i];
-            rs = NGR[i] - i;
-
-            totalWays = ls * rs;
-            sumMax += (long long)nums[i] * totalWays;
-        }
-
-        return sumMax - sumMin;
+        return maxi - mini;
     }
 };
