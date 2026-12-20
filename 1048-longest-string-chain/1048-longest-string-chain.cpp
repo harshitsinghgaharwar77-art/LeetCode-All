@@ -1,51 +1,36 @@
 class Solution {
-    // code taken form largest increasing subsequence
 private:
-    bool checkPossible(string &s1, string &s2) {
-        if (s1.size() != s2.size() + 1)
-            return false;
-
-        int first = 0, second = 0;
-
-        while (first < s1.size()) {
-            if (second < s2.size() && s1[first] == s2[second]) {
-                first++;
-                second++;
-            }
-            else {
-                first++;
-            }
+    bool isValid(string &s1, string &s2) {
+        int m = s1.size(), n = s2.size();
+        if (m + 1 != n) return false;
+        int i = 0, j = 0;
+        while (i < m && j < n) {
+            if (s1[i] == s2[j]) i++;
+            j++;
         }
-
-        return second == s2.size();
+        return i == m;
     }
-
-    static bool comp(string &s1, string &s2) {
-        return s1.size() < s2.size();
+    
+    int solveMemo(vector<string>& words, int n, int prev, int idx, vector<vector<int>>& dp) {
+        if (idx >= n) return 0;
+        if (dp[idx][prev + 1] != -1) return dp[idx][prev + 1];
+        // exclude
+        int excl = solveMemo(words, n, prev, idx + 1, dp);
+        // include
+        int incl = 0;
+        if (prev == -1 || isValid(words[prev], words[idx])) {
+            incl = 1 + solveMemo(words, n, idx, idx + 1, dp);
+        }
+        return dp[idx][prev + 1] = max(incl, excl);
     }
 
 public:
     int longestStrChain(vector<string>& words) {
+        sort(words.begin(), words.end(), [](const string &a, const string &b) {
+            return a.size() < b.size();
+        });
         int n = words.size();
-
-        sort(words.begin(), words.end(), comp);
-
-        vector<int> dp(n, 1);
-
-        int maxi = 1;
-
-        for (int i = 0; i < n; i++) {
-            for (int prev = 0; prev < i; prev++) {
-                if (checkPossible(words[i], words[prev]) &&
-                    1 + dp[prev] > dp[i]) {
-                    dp[i] = 1 + dp[prev];
-                }
-            }
-
-            if (dp[i] > maxi)
-                maxi = dp[i];
-        }
-
-        return maxi;
+        vector<vector<int>> dp(n, vector<int>(n + 1, -1));
+        return solveMemo(words, n, -1, 0, dp);
     }
 };
