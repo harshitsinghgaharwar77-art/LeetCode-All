@@ -1,123 +1,133 @@
 class Solution {
-    // recursive
-    int solve(string& a, string& b, int i, int j) {
+private:
+    // recursive solution
+    int solveRec(string s1, string s2, int i, int j) {
         // base case
-        if (i == a.length()) {
+        if (i == s1.length()) {
             int sum = 0;
-            for (int k = j; k < b.length(); k++) {
-                sum += b[k];
+            for (int x = j; x < s2.length(); x++) {
+                sum += s2[x];
             }
             return sum;
         }
-        if (j == b.length()) {
+
+        if (j == s2.length()) {
             int sum = 0;
-            for (int k = i; k < a.length(); k++) {
-                sum += a[k];
+            for (int x = i; x < s1.length(); x++) {
+                sum += s1[x];
             }
             return sum;
         }
+
         int ans = 0;
-        if (a[i] == b[j]) {
-            return solve(a, b, i + 1, j + 1);
+        if (s1[i] == s2[j]) {
+            return solveRec(s1, s2, i + 1, j + 1);
         } else {
-            // delete from a
-            int delA = a[i] + solve(a, b, i + 1, j);
-            // delete from b
-            int delB = b[j] + solve(a, b, i, j + 1);
+            // delete from s1
+            int delA = s1[i] + solveRec(s1, s2, i + 1, j);
+            // delete from s2
+            int delB = s2[j] + solveRec(s1, s2, i, j + 1);
             ans = min(delA, delB);
         }
         return ans;
     }
 
     // memoisation
-    int solveMem(string& a, string& b, int i, int j, vector<vector<int>>& dp) {
+    int solveMem(string s1, string s2, int i, int j, vector<vector<int>>& dp) {
         // base case
-        if (i == a.length()) {
+        if (i == s1.length()) {
             int sum = 0;
-            for (int k = j; k < b.length(); k++) {
-                sum += b[k];
+            for (int x = j; x < s2.length(); x++) {
+                sum += s2[x];
             }
             return sum;
         }
-        if (j == b.length()) {
+
+        if (j == s2.length()) {
             int sum = 0;
-            for (int k = i; k < a.length(); k++) {
-                sum += a[k];
+            for (int x = i; x < s1.length(); x++) {
+                sum += s1[x];
             }
             return sum;
         }
+
         if (dp[i][j] != -1)
             return dp[i][j];
+
         int ans = 0;
-        if (a[i] == b[j]) {
-            return dp[i][j] = solveMem(a, b, i + 1, j + 1, dp);
+        if (s1[i] == s2[j]) {
+            return dp[i][j] = solveMem(s1, s2, i + 1, j + 1, dp);
         } else {
-            // delete from a
-            int delA = a[i] + solveMem(a, b, i + 1, j, dp);
-            // delete from b
-            int delB = b[j] + solveMem(a, b, i, j + 1, dp);
+            // delete from s1
+            int delA = s1[i] + solveMem(s1, s2, i + 1, j, dp);
+            // delete from s2
+            int delB = s2[j] + solveMem(s1, s2, i, j + 1, dp);
             ans = min(delA, delB);
         }
         return dp[i][j] = ans;
     }
 
-    // Tabulation
-    int solveTab(string& a, string& b) {
-        int m = a.length(), n = b.length();
+    // tabulation
+    int solveTab(string s1, string s2) {
+        int m = s1.length(), n = s2.length();
         vector<vector<int>> dp(m + 1, vector<int>(n + 1, 0));
-        // base case analysis
+        // base case
         for (int j = n - 1; j >= 0; j--)
-            dp[m][j] = b[j] + dp[m][j + 1];
+            dp[m][j] = s2[j] + dp[m][j + 1];
         for (int i = m - 1; i >= 0; i--)
-            dp[i][n] = a[i] + dp[i + 1][n];
+            dp[i][n] = s1[i] + dp[i + 1][n];
         for (int i = m - 1; i >= 0; i--) {
             for (int j = n - 1; j >= 0; j--) {
-                int ans = 0;
-                if (a[i] == b[j]) {
-                    ans = dp[i + 1][j + 1];
+                if (s1[i] == s2[j]) {
+                    dp[i][j] = dp[i + 1][j + 1];
                 } else {
-                    // delete from a
-                    int delA = a[i] + dp[i + 1][j];
-                    // delete from b
-                    int delB = b[j] + dp[i][j + 1];
-                    ans = min(delA, delB);
+                    // delete from s1
+                    int delA = s1[i] + dp[i + 1][j];
+                    // delete from s2
+                    int delB = s2[j] + dp[i][j + 1];
+                    dp[i][j] = min(delA, delB);
                 }
-                dp[i][j] = ans;
             }
         }
         return dp[0][0];
     }
 
-    // space optimised
-    int solveFinal(string& a, string& b){
-        int m = a.length(), n = b.length();
-        vector<int> next(n+1, 0), curr(n+1, 0);
-         // base case
-        for(int j = n-1; j >= 0; j--)
-            next[j] = b[j] + next[j+1];
-        for(int i = m-1; i >= 0; i--){
-            // main part -> base case se mila
-            curr[n] = a[i] + next[n];
-            for(int j = n-1; j >= 0; j--){
-                if(a[i] == b[j]){
-                    curr[j] = next[j+1];
-                }
-                else{
-                    // delete from a
-                    int deleteA = a[i] + next[j];
-                    // delete from b
-                    int deleteB = b[j] + curr[j+1];
-                    curr[j] = min(deleteA, deleteB);
-                }
-            }
-            next = curr;
+    // space optimised solution
+
+    int solveFinal(string s1, string s2) {
+        int m = s1.length(), n = s2.length();
+        vector<int> dp(n + 1, 0);
+        // Base case: s1 is exhausted
+        for (int j = n - 1; j >= 0; j--) {
+            dp[j] = s2[j] + dp[j + 1];
         }
-        return next[0];
+        for (int i = m - 1; i >= 0; i--) {
+            // Base case: s2 is exhausted
+            int diagonal = dp[n];
+            dp[n] = s1[i] + dp[n];
+            for (int j = n - 1; j >= 0; j--) {
+                int below = dp[j];
+                if (s1[i] == s2[j]) {
+                    dp[j] = diagonal;
+                } else {
+                    // delete from s1
+                    int delA = s1[i] + below;
+                    // delete from s2
+                    int delB = s2[j] + dp[j + 1];
+                    dp[j] = min(delA, delB);
+                }
+                diagonal = below;
+            }
+        }
+        return dp[0];
     }
+
 public:
     int minimumDeleteSum(string s1, string s2) {
+        // return solveRec(s1, s2, 0, 0);
         // int m = s1.length(), n = s2.length();
-        // vector<vector<int>> dp(m, vector<int>(n,-1));
+        // vector<vector<int>> dp(m+1, vector<int>(n+1, -1));
+        // return solveMem(s1, s2, 0, 0, dp);
         return solveFinal(s1, s2);
     }
 };
