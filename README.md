@@ -311,6 +311,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -535,6 +536,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
@@ -1053,6 +1055,7 @@
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
 | [3360-stone-removal-game](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
