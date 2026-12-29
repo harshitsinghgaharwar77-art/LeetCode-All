@@ -1,34 +1,37 @@
 class Solution {
 public:
     string minWindow(string s, string t) {
-        int n = s.length(), m = t.length();
-        if(m > n) return "";
-        unordered_map<char, int> mpp;
-        // store freq of t in mpp
-        for(char &ch : t) mpp[ch]++;
-
-        int reqCnt = m, i = 0, j = 0, winSiz = INT_MAX, start_i = 0;
-        while(j < n){
-            char ch = s[j];
-            if(mpp[ch] > 0){
-                reqCnt--;
-            }
-            mpp[ch]--;
-            while(reqCnt == 0){
-                // start shrinking the window
-                int currWinSiz = j-i+1;
-                if(winSiz > currWinSiz){
-                    winSiz = currWinSiz;
-                    start_i = i;
-                }
-                mpp[s[i]]++;
-                if(mpp[s[i]] > 0){
-                    reqCnt++;
-                }
-                i++;
-            }
-            j++;
+        // hashmap to store the frequencies
+        int hash[256] = {0};
+        int l = 0, r = 0, minLen = INT_MAX, cnt = 0, startIdx= -1, m = s.size(), n = t.size();
+        // insert all the occurence of t characters in hashmap
+        for(int i = 0; i < n; i++){
+            hash[t[i]]++;
         }
-        return winSiz == INT_MAX ? "" : s.substr(start_i,winSiz);
+        // hum l aur r ko move karenge
+        // jab bhi koyi valid substring milgi toh window ko reduce karenge
+        // jis point pe window shrink na ho wahi humari required string hogi
+        while(r < m){
+            if(hash[s[r]] > 0){
+                // common characters
+                cnt++;
+            }
+            // frequency ko reduce karenge
+            // jaise hi kisi ki freq +ve milegi iska matlab woh dusri string ka ek character hai
+            hash[s[r]]--;
+            while(cnt == n){
+                if(r-l+1 < minLen){
+                    minLen = r-l+1;
+                    startIdx = l;
+                }
+                hash[s[l]]++;
+                if(hash[s[l]] > 0){
+                    cnt--;
+                }
+                l++;
+            }
+            r++;
+        }
+        return (startIdx == -1) ? "" : s.substr(startIdx, minLen);
     }
 };
