@@ -71,6 +71,7 @@
 | [0654-maximum-binary-tree](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0654-maximum-binary-tree) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0692-top-k-frequent-words) |
+| [0697-degree-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0697-degree-of-an-array) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0713-subarray-product-less-than-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0713-subarray-product-less-than-k) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -375,6 +376,7 @@
 | [0645-set-mismatch](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0692-top-k-frequent-words) |
+| [0697-degree-of-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0697-degree-of-an-array) |
 | [0721-accounts-merge](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0721-accounts-merge) |
 | [0804-unique-morse-code-words](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0804-unique-morse-code-words) |
 | [0846-hand-of-straights](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0846-hand-of-straights) |
