@@ -172,6 +172,7 @@
 | [1929-concatenation-of-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1929-concatenation-of-array) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1980-find-unique-binary-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1980-find-unique-binary-string) |
 | [1991-find-the-middle-index-in-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2011-final-value-of-variable-after-performing-operations) |
@@ -417,6 +418,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [1980-find-unique-binary-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1980-find-unique-binary-string) |
 | [2032-two-out-of-three](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2032-two-out-of-three) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -528,6 +530,7 @@
 | [1898-maximum-number-of-removable-characters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1898-maximum-number-of-removable-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [1980-find-unique-binary-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1980-find-unique-binary-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -726,6 +729,7 @@
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
+| [1980-find-unique-binary-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1980-find-unique-binary-string) |
 ## Bracket Sequences
 |  |
 | ------- |
