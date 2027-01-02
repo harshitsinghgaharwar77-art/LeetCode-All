@@ -199,6 +199,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2574-left-and-right-sum-differences) |
 | [2594-minimum-time-to-repair-cars](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2594-minimum-time-to-repair-cars) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2653-sliding-subarray-beauty](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2653-sliding-subarray-beauty) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2747-count-zero-request-servers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2747-count-zero-request-servers) |
@@ -299,6 +300,7 @@
 | [2469-convert-the-temperature](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2582-pass-the-pillow](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2582-pass-the-pillow) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2652-sum-multiples](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2769-find-the-maximum-achievable-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -427,6 +429,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2653-sliding-subarray-beauty](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2653-sliding-subarray-beauty) |
 | [2747-count-zero-request-servers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2747-count-zero-request-servers) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -687,6 +690,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2560-house-robber-iv](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2560-house-robber-iv) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -730,6 +734,7 @@
 | [1718-construct-the-lexicographically-largest-valid-sequence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1718-construct-the-lexicographically-largest-valid-sequence) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
 | [1980-find-unique-binary-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1980-find-unique-binary-string) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -1126,6 +1131,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2747-count-zero-request-servers](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2747-count-zero-request-servers) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3024-type-of-triangle](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/3024-type-of-triangle) |
@@ -1351,6 +1357,7 @@
 | [1201-ugly-number-iii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2597-the-number-of-beautiful-subsets](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2597-the-number-of-beautiful-subsets) |
 ## Sliding Window
 |  |
 | ------- |
