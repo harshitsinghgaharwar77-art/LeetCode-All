@@ -460,6 +460,7 @@
 | [0412-fizz-buzz](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0451-sort-characters-by-frequency) |
+| [0459-repeated-substring-pattern](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0474-ones-and-zeroes) |
 | [0500-keyboard-row](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0500-keyboard-row) |
 | [0516-longest-palindromic-subsequence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0516-longest-palindromic-subsequence) |
@@ -1614,6 +1615,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0214-shortest-palindrome) |
+| [0459-repeated-substring-pattern](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1392-longest-happy-prefix) |
 ## Boyer–Moore String-Search Algorithm
@@ -1714,6 +1716,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0214-shortest-palindrome) |
+| [0459-repeated-substring-pattern](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1392-longest-happy-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/2301-match-substring-after-replacement) |
@@ -1722,6 +1725,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0214-shortest-palindrome) |
+| [0459-repeated-substring-pattern](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0686-repeated-string-match) |
 | [1392-longest-happy-prefix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/1392-longest-happy-prefix) |
 ## Bubble Sort
