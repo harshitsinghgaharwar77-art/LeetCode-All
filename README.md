@@ -60,6 +60,7 @@
 | [0500-keyboard-row](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0500-keyboard-row) |
 | [0502-ipo](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0503-next-greater-element-ii) |
+| [0506-relative-ranks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0542-01-matrix) |
@@ -1080,6 +1081,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0475-heaters) |
 | [0502-ipo](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0502-ipo) |
+| [0506-relative-ranks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0645-set-mismatch) |
@@ -1446,6 +1448,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0451-sort-characters-by-frequency) |
 | [0480-sliding-window-median](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0480-sliding-window-median) |
 | [0502-ipo](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0502-ipo) |
+| [0506-relative-ranks](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0692-top-k-frequent-words](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0692-top-k-frequent-words) |
