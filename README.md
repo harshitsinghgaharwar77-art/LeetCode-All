@@ -462,6 +462,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0474-ones-and-zeroes) |
+| [0482-license-key-formatting](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0482-license-key-formatting) |
 | [0500-keyboard-row](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0500-keyboard-row) |
 | [0516-longest-palindromic-subsequence](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0516-longest-palindromic-subsequence) |
 | [0520-detect-capital](https://github.com/harshitsinghgaharwar77-art/LeetCode-All/tree/master/0520-detect-capital) |
